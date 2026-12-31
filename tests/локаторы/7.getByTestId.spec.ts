@@ -72,7 +72,7 @@ test.describe('Специальные случаи для getByTestId()', () => 
 
   // Задание 3: Найди футер страницы и проверь текст копирайта
   test('Проверить футер страницы', async ({ page }) => {
-    const footer = page.getByTestId('page-footer'); 
+    const footer = page.getByTestId('page-footer');
     const copyright = footer.getByTestId('copyright-text');
     await expect(copyright).toContainText('2023');
   });
